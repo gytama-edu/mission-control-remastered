@@ -1,0 +1,8 @@
+{
+  "name": "Remix: Mission Control",
+  "description": "A space-themed classroom command center for teachers to manage student points, lives, and meetings through a clean dashboard.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
